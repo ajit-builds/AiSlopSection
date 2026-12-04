@@ -1,0 +1,38 @@
+:root {
+  /* Core Agency Palette */
+  --color-paper: #f4f2ed;
+  --color-ink: #111110;
+  --color-ink-muted: #5e5c56;
+  --color-dark: #0a0a0c;
+  --color-black: #000000;
+  --color-white: #f5f4f0;
+  --color-white-muted: rgba(245, 244, 240, 0.56);
+  --color-white-subtle: rgba(245, 244, 240, 0.28);
+
+  /* Architectural Grid Rules */
+  --color-rule-light: rgba(17, 17, 16, 0.12);
+  --color-rule-dark: rgba(245, 244, 240, 0.14);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Intentional Satire Font (Scene 2 only) */
+  --font-slop-display: 'Syne', 'Arial Black', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-mono: clamp(0.6875rem, 0.65rem + 0.15vw, 0.78rem);
+  --text-body: clamp(1rem, 0.94rem + 0.28vw, 1.1875rem);
+  --text-lead: clamp(1.375rem, 1.1rem + 1.25vw, 2.25rem);
+  --text-display: clamp(2.15rem, 1.35rem + 3.4vw, 4.75rem);
+  --text-reveal: clamp(2.35rem, 1.3rem + 4.4vw, 6.25rem);
+
+  /* Spacing & Layout */
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --max-width: 1440px;
+  --section-py: clamp(4.5rem, 10vh, 8.5rem);
+
+  /* Radii */
+  --radius-none: 0px;
+}
